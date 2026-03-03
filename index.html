@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گورنمنٹ جابز 2026 | رزلٹس، رول نمبر سلپ اور سرکاری نوکریاں</title>
+    <meta name="description"
+        content="تازہ ترین سرکاری نوکریاں 2026، رزلٹ، میرٹ لسٹ اور رول نمبر سلپ کی مکمل معلومات۔ پنجاب، سندھ، کے پی کے اور وفاقی ملازمتوں کے الرٹس۔">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Join WhatsApp Header -->
+    <div class="join-alert">
+        <div class="container">
+            <p>روزانہ جاب اپڈیٹس کے لیے ہمارا واٹس ایپ چینل جوائن کریں!</p>
+            <a href="javascript:void(0)" onclick="openWhatsAppModal()" class="whatsapp-btn"><i
+                    class="fab fa-whatsapp"></i> واٹس ایپ میسج کریں</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-university"></i>
+                <div class="logo-text">
+                    <h1>سرکاری<span>نوکریاں</span></h1>
+                    <p>باوثوق جاب پورٹل 2026</p>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">ہوم پیج</a></li>
+                    <li><a href="#latest-jobs">نوکریاں</a></li>
+                    <li><a href="#results-section">رزلٹس</a></li>
+                    <li><a href="#slips-section">رول نمبر سلپ</a></li>
+                    <li><a href="#">گائیڈ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-search">
+                <button><i class="fas fa-search"></i></button>
+                <input type="text" id="jobSearch" placeholder="محکمہ یا تعلیم لکھیں...">
+            </div>
+
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Category & Filter Bar -->
+    <div class="category-bar">
+        <div class="container filters-wrapper">
+            <div class="filter-group">
+                <select id="provinceFilter">
+                    <option value="all">تمام صوبے (Province)</option>
+                    <option value="punjab">پنجاب</option>
+                    <option value="sindh">سندھ</option>
+                    <option value="kpk">کے پی کے</option>
+                    <option value="balochistan">بلوچستان</option>
+                    <option value="federal">وفاقی</option>
+                </select>
+                <select id="educationFilter">
+                    <option value="all">تعلیم (Education)</option>
+                    <option value="Matric">میٹرک</option>
+                    <option value="Inter">انٹر</option>
+                    <option value="Bachelor">بیچلر</option>
+                    <option value="Masters">ماسٹرز</option>
+                </select>
+                <select id="deptFilter">
+                    <option value="all">محکمہ (Department)</option>
+                    <option value="army">پاک آرمی</option>
+                    <option value="police">پولیس</option>
+                    <option value="teaching">تعلیم</option>
+                    <option value="banking">بینکنگ</option>
+                </select>
+            </div>
+            <div class="quick-tags">
+                <button class="cat-tag active" data-category="all">آج کی نوکریاں</button>
+                <button class="cat-tag" data-category="army">آرمی جابز</button>
+                <button class="cat-tag" data-category="police">پولیس جابز</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="container page-layout">
+        <section class="content-area">
+            <!-- Ad Placeholder Top -->
+            <div class="ad-slot top-ad">
+                <p>Google AdSense Placeholder</p>
+            </div>
+
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-flex">
+                    <div class="hero-content">
+                        <h2>سرکاری ملازمت <span>2026</span> کا سفر یہاں سے شروع ہوتا ہے</h2>
+                        <p>تازہ ترین جابز، ٹیسٹ کے نتائج اور رول نمبر سلپس کی بروقت معلومات۔</p>
+                        <div class="hero-btns">
+                            <a href="#latest-jobs" class="btn btn-primary">آج کی نوکریاں</a>
+                            <a href="#results-section" class="btn btn-outline">اپنا رزلٹ دیکھیں</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600&auto=format&fit=crop"
+                            alt="Businessman" id="heroManImg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest Jobs -->
+            <div id="latest-jobs" class="section-header">
+                <h3>تازہ ترین سرکاری نوکریاں</h3>
+                <div class="header-line"></div>
+            </div>
+            <div class="job-grid" id="jobGrid"></div>
+
+            <!-- Tools Section -->
+            <div class="section-container" id="tools-section">
+                <div class="section-header">
+                    <h3>مفید ٹولز (Useful Tools)</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="tools-grid">
+                    <div class="tool-card" onclick="openAgeCalculator()">
+                        <i class="fas fa-calculator"></i>
+                        <h4>ایج کیلکولیٹر (Age Calculator)</h4>
+                        <p>عمر کی حد چیک کرنے کے لیے</p>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-file-invoice"></i>
+                        <h4>CV میکر (CV Maker)</h4>
+                        <p>پروفیشنل CV بنائیں</p>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-percent"></i>
+                        <h4>میرٹ کیلکولیٹر</h4>
+                        <p>اپنا میرٹ چیک کریں</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preparation Section -->
+            <div class="section-container" id="prep-section">
+                <div class="section-header">
+                    <h3>آن لائن ٹیسٹ کی تیاری (MCQs)</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="prep-grid">
+                    <div class="prep-card">
+                        <i class="fas fa-star"></i>
+                        <h4>PPSC تیاری</h4>
+                        <p>پنجاب پبلک سروس کمیشن کے اہم سوالات</p>
+                        <a href="javascript:void(0)" onclick="startMCQTest('ppsc')">مشق شروع کریں</a>
+                    </div>
+                    <div class="prep-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>آرمی ٹیسٹ تیاری</h4>
+                        <p>پاک آرمی ابتدائی ٹیسٹ کے اہم ایم سی کیوز</p>
+                        <a href="javascript:void(0)" onclick="startMCQTest('army')">مشق شروع کریں</a>
+                    </div>
+                    <div class="prep-card">
+                        <i class="fas fa-book"></i>
+                        <h4>NTS تیاری</h4>
+                        <p>این ٹی ایس اور دیگر ٹیسٹنگ سروسز کے لیے</p>
+                        <a href="javascript:void(0)" onclick="startMCQTest('nts')">مشق شروع کریں</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Past Papers Section -->
+            <div class="section-container" id="papers-section">
+                <div class="section-header">
+                    <h3>پاسٹ پیپرز اور سلیبس (PDF)</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="update-list" id="papersList">
+                    <div class="update-item">
+                        <h5>پنجاب پولیس کانسٹیبل پاسٹ پیپرز 2020-2025</h5>
+                        <a href="#" class="badge">Download PDF</a>
+                    </div>
+                    <div class="update-item">
+                        <h5>PPSC جونیئر کلرک سلیبس اور پیپر پیٹرن</h5>
+                        <a href="#" class="badge">Download PDF</a>
+                    </div>
+                    <div class="update-item">
+                        <h5>پاک آرمی سلیبس (Technical Cadet Course)</h5>
+                        <a href="#" class="badge">Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results-section" class="section-container">
+                <div class="section-header">
+                    <h3>ٹیسٹ رزلٹس اور میرٹ لسٹ</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="update-list" id="resultsGrid">
+                    <!-- JS will inject results here -->
+                </div>
+            </div>
+
+            <!-- Roll No Slips Section -->
+            <div id="slips-section" class="section-container">
+                <div class="section-header">
+                    <h3>رول نمبر سلپ اور انٹرویو شیڈول</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="update-list" id="slipsGrid">
+                    <!-- JS will inject slips here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <!-- Social Join Widget -->
+            <div class="sidebar-widget join-widget">
+                <h4>ہم سے جڑے رہیں</h4>
+                <div class="social-vertical">
+                    <a href="#" class="social-btn wa"><i class="fab fa-whatsapp"></i> واٹس ایپ گروپ</a>
+                    <a href="#" class="social-btn tg"><i class="fab fa-telegram"></i> ٹیلی گرام چینل</a>
+                </div>
+            </div>
+
+            <!-- Department Links -->
+            <div class="sidebar-widget">
+                <h4>مقبول ادارے (Departments)</h4>
+                <ul class="widget-links">
+                    <li><a href="#" data-query="Pakistan Army">پاک آرمی</a></li>
+                    <li><a href="#" data-query="Pakistan Police">پاکستان پولیس</a></li>
+                    <li><a href="#" data-query="FPSC">FPSC - فیڈرل پبلک سروس</a></li>
+                    <li><a href="#" data-query="PPSC">PPSC - پنجاب پبلک سروس</a></li>
+                    <li><a href="#" data-query="NTS">NTS - ٹیسٹنگ سروس</a></li>
+                </ul>
+            </div>
+
+            <!-- Ad Placeholder Sidebar -->
+            <div class="ad-slot sidebar-ad">
+                <p>بہترین تیاری کے لیے گائیڈز</p>
+                <a href="javascript:void(0)" onclick="showBooksStore()" class="affiliate-link">یہ کتاب خریدیں</a>
+            </div>
+
+            <div class="sidebar-widget">
+                <h4>اہم نوٹس</h4>
+                <p style="font-size: 0.9rem; color: var(--text-muted);">کسی بھی جاب کے لیے پیسے نہ دیں، سرکاری نوکری صرف
+                    میرٹ پر ملتی ہے۔</p>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Enhanced Detail Modal -->
+    <div id="jobDetailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Books Store Modal -->
+    <div id="booksStoreModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBooksStore()">&times;</span>
+            <h2 style="color: var(--accent-gold); text-align: center; margin-bottom: 30px;">کتابوں کا اسٹور (Preparation
+                Books)</h2>
+            <div id="booksGrid" class="job-grid">
+                <!-- Books will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Message Modal -->
+    <div id="whatsappModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeWhatsAppModal()">&times;</span>
+            <div class="modal-header" style="text-align: center;">
+                <i class="fab fa-whatsapp" style="font-size: 3rem; color: var(--wa-green); margin-bottom: 15px;"></i>
+                <h2 style="color: var(--accent-gold);">واٹس ایپ میسج بھیجیں</h2>
+                <p>اپنی انکوائری لکھیں اور سبمٹ کریں</p>
+            </div>
+            <form class="app-form" onsubmit="sendWhatsAppMessage(event)">
+                <div class="form-group">
+                    <label>آپ کا نام</label>
+                    <input type="text" id="waName" placeholder="اپنا نام لکھیں..." required>
+                </div>
+                <div class="form-group">
+                    <label>میسج (Message)</label>
+                    <textarea id="waMessage" placeholder="اپنا پیغام یہاں لکھیں..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn"
+                    style="background: var(--wa-green); color: white; width: 100%;">واٹس ایپ پر بھیجیں (Send on
+                    WhatsApp)</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Panel Modal (Hidden) -->
+    <div id="adminPanelModal" class="modal">
+        <div class="modal-content" style="max-width: 1000px;">
+            <span class="close-modal" onclick="closeAdminPanel()">&times;</span>
+            <div class="modal-header" style="text-align: center;">
+                <h2 style="color: var(--accent-gold); margin-bottom: 20px;">ایڈمن پینل (درخواست گزار اور سبسکرائبرز)
+                </h2>
+                <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 20px;">
+                    <button class="btn-primary" onclick="showAdminSection('apps')" style="color: black;">درخواستیں
+                        (Applications)</button>
+                    <button class="btn-outline" onclick="showAdminSection('subs')"
+                        style="color: var(--accent-gold); border-color: var(--accent-gold);">سبسکرائبرز
+                        (Subscribers)</button>
+                </div>
+            </div>
+
+            <!-- Applications Section -->
+            <div id="appsSection" class="admin-section">
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; color: white; text-align: right;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--accent-gold);">
+                                <th style="padding: 15px;">نام</th>
+                                <th style="padding: 15px;">شناختی کارڈ / فون</th>
+                                <th style="padding: 15px;">تعلیم</th>
+                                <th style="padding: 15px;">جاب کا نام</th>
+                                <th style="padding: 15px;">تاریخ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="appTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Subscribers Section -->
+            <div id="subsSection" class="admin-section" style="display: none;">
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; color: white; text-align: right;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--accent-gold);">
+                                <th style="padding: 15px;">نام</th>
+                                <th style="padding: 15px;">ای میل (Email)</th>
+                                <th style="padding: 15px;">تاریخ</th>
+                            </tr>
+                        </thead>
+                        <tbody id="subsTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="noAppData" style="text-align: center; padding: 40px; display: none;">
+                <p>فی الحال کوئی ڈیٹا موصول نہیں ہوا۔</p>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn-outline" onclick="clearAllData()" style="color: #ef4444; border-color: #ef4444;">تمام
+                    ڈیٹا صاف کریں</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>گورنمنٹ جابز پورٹل 2026</h3>
+                    <p>پاکستان بھر کی سرکاری اور پرائیویٹ ملازمتوں کے لیے نمبر 1 ویب سائٹ۔ ہمارا مقصد درست اور بروقت
+                        معلومات آپ تک پہنچانا ہے۔</p>
+                </div>
+                <div class="footer-links">
+                    <h4>فوری لنکس</h4>
+                    <ul>
+                        <li><a href="#">رابطہ کریں</a></li>
+                        <li><a href="#">اشتہار دیں</a></li>
+                        <li><a href="#">رول نمبر سلپ</a></li>
+                        <li><a href="#">رزلٹس</a></li>
+                    </ul>
+                </div>
+                <div class="footer-subscription">
+                    <h4>جاب الرٹس حاصل کریں</h4>
+                    <p>روزانہ نئی نوکریوں کی معلومات اپنے ای میل پر حاصل کریں۔</p>
+                    <form class="app-form" onsubmit="saveSubscriber(event)" style="margin-top: 15px;">
+                        <input type="text" id="subName" placeholder="آپ کا نام" required
+                            style="width: 100%; margin-bottom: 10px; background: #111; border: 1px solid #333; padding: 10px; color: white; border-radius: 5px;">
+                        <input type="email" id="subEmail" placeholder="آپ کا ای میل" required
+                            style="width: 100%; margin-bottom: 10px; background: #111; border: 1px solid #333; padding: 10px; color: white; border-radius: 5px;">
+                        <button type="submit" class="btn-primary"
+                            style="width: 100%; color: black; border: none; padding: 10px; cursor: pointer;">سبسکرائب
+                            کریں</button>
+                    </form>
+                    <p id="subSuccess" style="color: var(--wa-green); display: none; margin-top: 10px;">شکریہ! آپ
+                        کامیابی سے سبسکرائب ہو چکے ہیں۔</p>
+                </div>
+            </div>
+
+            <div class="legal-disclaimer">
+                <p><strong>ڈس کلیمر:</strong> یہ ویب سائٹ صرف تعلیمی اور معلوماتی مقاصد کے لیے بنائی گئی ہے۔ ہمارا کسی
+                    سرکاری ادارے سے کوئی براہ راست تعلق نہیں ہے۔ اپلائی کرنے سے پہلے آفیشل اشتہار اور ادارے کی ویب سائٹ
+                    لازمی وزٹ کریں۔</p>
+            </div>
+
+            <div class="footer-bottom">
+                <p dir="ltr">&copy; 2026 Govt Jobs Hub. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
